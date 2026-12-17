@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Bookstore</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Mini Bookstore</h1>
+  <p>Deployed with GitHub Actions. Version {{ version }}</p>
+  <ul>
+    {% for book in books %}
+    <li><strong>{{ book.title }}</strong> by {{ book.author }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
