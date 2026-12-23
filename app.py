@@ -2,7 +2,7 @@ from flask import Flask, jsonify, render_template
 
 app = Flask(__name__)
 
-VERSION = "1.0"
+VERSION = "2.0"
 
 BOOKS = [
     {"title": "Clean Code", "author": "Robert C. Martin"},
